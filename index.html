@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roger vs. Mardnak Guys</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game">
+      <h1>Roger vs. Mardnak Guys</h1>
+      <p class="subtitle">Fight your way through the Mardnak squad.</p>
+
+      <section class="status-board">
+        <article class="card" id="roger-card">
+          <h2>Roger</h2>
+          <p class="hp-label">HP <span id="roger-hp">120</span> / 120</p>
+          <div class="bar">
+            <div class="bar-fill hero" id="roger-bar"></div>
+          </div>
+          <p id="roger-state">Ready for battle.</p>
+        </article>
+
+        <article class="card" id="enemy-card">
+          <h2 id="enemy-name">Mardnak Grunt 1</h2>
+          <p class="hp-label">HP <span id="enemy-hp">70</span> / 70</p>
+          <div class="bar">
+            <div class="bar-fill enemy" id="enemy-bar"></div>
+          </div>
+          <p id="enemy-count">Enemies left: 3</p>
+        </article>
+      </section>
+
+      <section class="controls">
+        <button id="attack-btn">Attack</button>
+        <button id="guard-btn">Guard</button>
+        <button id="heal-btn">Heal</button>
+        <button id="restart-btn" class="ghost">Restart</button>
+      </section>
+
+      <section class="log-wrap">
+        <h3>Battle Log</h3>
+        <ul id="battle-log"></ul>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
